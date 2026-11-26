@@ -74,6 +74,8 @@
       --line: #e4e0d7;
       --accent: #1f3a5f;
       --accent-soft: #e8edf4;
+      --note-bg: #eef1f5;
+      --note-line: #dde3ec;
       --serif: "Newsreader", Georgia, "Times New Roman", serif;
       --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
@@ -87,6 +89,8 @@
         --line: #2a2e35;
         --accent: #9db8e0;
         --accent-soft: #1e2733;
+      --note-bg: #171b21;
+      --note-line: #262c35;
       }
     }
     *, *::before, *::after { box-sizing: border-box; }
@@ -191,6 +195,20 @@
     .items .source { font-size: 0.82rem; font-weight: 500; color: var(--faint); white-space: nowrap; }
     .items .source::after { content: " ↗"; }
     .items .sub { grid-column: 1 / -1; font-size: 0.88rem; color: var(--muted); }
+
+    /* Writing cards */
+    .notes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .note {
+      display: flex; flex-direction: column; height: 100%;
+      background: var(--note-bg); border: 1px solid var(--note-line); border-radius: 12px;
+      padding: 18px 20px; color: var(--text);
+      transition: border-color .15s, transform .15s, box-shadow .15s;
+    }
+    .note:hover { text-decoration: none; border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 10px 24px -16px rgba(0,0,0,.35); }
+    .note-meta { font-size: 0.74rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--faint); margin-bottom: 6px; }
+    .note-title { font-family: var(--serif); font-size: 1.12rem; font-weight: 500; line-height: 1.3; margin-bottom: 8px; }
+    .note-sum { font-size: 0.88rem; line-height: 1.55; color: var(--muted); flex: 1; }
+    .note-cta { margin-top: 12px; font-size: 0.82rem; font-weight: 500; color: var(--accent); }
     footer { border-top: 1px solid var(--line); padding: 24px 0 32px; font-size: 0.85rem; color: var(--faint); }
     footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
     @media (max-width: 680px) {
@@ -201,6 +219,7 @@
       .portrait { order: -1; width: 128px; height: 128px; box-shadow: 0 0 0 6px var(--surface), 0 0 0 7px var(--line); }
       .paper { padding: 22px 20px 22px 24px; }
       .items a { grid-template-columns: 1fr; }
+      .notes { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
   </style>
@@ -293,19 +312,43 @@
     </section>
     <section id="writing" aria-labelledby="writing-h">
       <div class="section-head"><h2 id="writing-h">Writing</h2><span class="count">6 articles</span></div>
-      <ul class="items">
-        <li><a href="https://dzone.com/articles/breaking-the-chains-of-the-gil-in-python" target="_blank" rel="noopener">
-          <span class="title">Breaking the Chains of the GIL in Python</span><span class="source">DZone</span></a></li>
-        <li><a href="https://dzone.com/articles/the-jvm-pause-that-wasnt-a-war-story" target="_blank" rel="noopener">
-          <span class="title">The JVM Pause That Wasn't: A War Story</span><span class="source">DZone</span></a></li>
-        <li><a href="https://dzone.com/articles/optimizing-apache-spark-performance" target="_blank" rel="noopener">
-          <span class="title">Optimizing Apache Spark Performance</span><span class="source">DZone</span></a></li>
-        <li><a href="https://hackernoon.com/the-anatomy-of-a-write-operation" target="_blank" rel="noopener">
-          <span class="title">The Anatomy of a Write Operation</span><span class="source">HackerNoon</span></a></li>
-        <li><a href="https://hackread.com/power-of-vector-databases-era-of-ai-search/" target="_blank" rel="noopener">
-          <span class="title">The Power of Vector Databases in the Era of AI Search</span><span class="source">HackRead</span></a></li>
-        <li><a href="https://www.techtimes.com/articles/312058/20250924/chatbot-cyber-threat-securing-next-wave-genai-tools.htm" target="_blank" rel="noopener">
-          <span class="title">Chatbot Cyber Threats &amp; Securing the Next Wave of GenAI Tools</span><span class="source">TechTimes</span></a></li>
+      <ul class="notes">
+        <li><a class="note" href="https://dzone.com/articles/breaking-the-chains-of-the-gil-in-python" target="_blank" rel="noopener">
+          <span class="note-meta">DZone · Nov 2025</span>
+          <span class="note-title">Breaking the Chains of the GIL in Python</span>
+          <span class="note-sum">How Python 3.14&#x27;s optional, free-threaded build lets threads run truly in parallel, and the catches: slower single-threaded code, new race conditions, and C extensions that can quietly bring the GIL back.</span>
+          <span class="note-cta">Read on DZone ↗</span>
+        </a></li>
+        <li><a class="note" href="https://dzone.com/articles/the-jvm-pause-that-wasnt-a-war-story" target="_blank" rel="noopener">
+          <span class="note-meta">DZone · Nov 2025</span>
+          <span class="note-title">The JVM Pause That Wasn&#x27;t: A War Story</span>
+          <span class="note-sum">A 15-second stop-the-world pause that wasn&#x27;t the garbage collector&#x27;s fault: GC log writes were blocking on a disk saturated by another process. Lessons on spotting I/O stalls and keeping blocking I/O off critical paths.</span>
+          <span class="note-cta">Read on DZone ↗</span>
+        </a></li>
+        <li><a class="note" href="https://dzone.com/articles/optimizing-apache-spark-performance" target="_blank" rel="noopener">
+          <span class="note-meta">DZone · Oct 2025</span>
+          <span class="note-title">Optimizing Apache Spark Performance</span>
+          <span class="note-sum">A practical tuning guide for Spark jobs, covering cluster and shuffle configuration, efficient DataFrame code and broadcast joins, columnar storage layouts, and using the Spark UI to find bottlenecks.</span>
+          <span class="note-cta">Read on DZone ↗</span>
+        </a></li>
+        <li><a class="note" href="https://hackernoon.com/the-anatomy-of-a-write-operation" target="_blank" rel="noopener">
+          <span class="note-meta">HackerNoon · Nov 2025</span>
+          <span class="note-title">The Anatomy of a Write Operation</span>
+          <span class="note-sum">Follows a single Python file.write() down through libc, the page cache, the ext4 journal, the block layer and the SSD controller, and explains why durable data needs an explicit fsync.</span>
+          <span class="note-cta">Read on HackerNoon ↗</span>
+        </a></li>
+        <li><a class="note" href="https://hackread.com/power-of-vector-databases-era-of-ai-search/" target="_blank" rel="noopener">
+          <span class="note-meta">HackRead · Oct 2025</span>
+          <span class="note-title">The Power of Vector Databases in the Era of AI Search</span>
+          <span class="note-sum">An introduction to embeddings and approximate nearest-neighbor search, and why meaning-based retrieval has become a core layer of the modern data stack, from recommendations to RAG chatbots.</span>
+          <span class="note-cta">Read on HackRead ↗</span>
+        </a></li>
+        <li><a class="note" href="https://www.techtimes.com/articles/312058/20250924/chatbot-cyber-threat-securing-next-wave-genai-tools.htm" target="_blank" rel="noopener">
+          <span class="note-meta">TechTimes · Sep 2025</span>
+          <span class="note-title">Chatbot Cyber Threats &amp; Securing the Next Wave of GenAI Tools</span>
+          <span class="note-sum">As AI agents browse, run code and call APIs, prompt injection becomes a real attack surface. Argues for layered defenses: untrusted inputs, least privilege, output validation and regular red-teaming.</span>
+          <span class="note-cta">Read on TechTimes ↗</span>
+        </a></li>
       </ul>
     </section>
   </main>
