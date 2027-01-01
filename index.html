@@ -61,6 +61,25 @@
     "url": "https://aclanthology.org/2026.eacl-industry.62/"
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Scaling Perception, Not Just Models: Semantic-then-Spatial Grounding for Dense GUIs",
+    "author": [
+      {"@type": "Person", "name": "Shreyash Kawalkar"},
+      {"@type": "Person", "name": "Yuan Ling"},
+      {"@type": "Person", "name": "Shujing Dong"},
+      {"@type": "Person", "name": "Xuxiang Wu"},
+      {"@type": "Person", "name": "Nataraj Mocherla", "url": "https://natarajmocherla.net/"},
+      {"@type": "Person", "name": "Ayush Goyal"}
+    ],
+    "datePublished": "2027",
+    "isPartOf": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops",
+    "pagination": "711-719",
+    "sameAs": ["https://openaccess.thecvf.com/content/WACV2027W/UniMUG/html/Kawalkar_Scaling_Perception_Not_Just_Models_Semantic-then-Spatial_Grounding_for_Dense_GUIs_WACVW_2027_paper.html", "https://openaccess.thecvf.com/content/WACV2027W/UniMUG/papers/Kawalkar_Scaling_Perception_Not_Just_Models_Semantic-then-Spatial_Grounding_for_Dense_GUIs_WACVW_2027_paper.pdf"]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -173,6 +192,7 @@
       padding: 28px 30px; position: relative; overflow: hidden;
     }
     .paper::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--accent); }
+    .paper + .paper { margin-top: 20px; }
     .paper .meta { font-size: 0.82rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--faint); margin: 0 0 8px; }
     .paper h3 { font-family: var(--serif); font-weight: 500; font-size: 1.45rem; line-height: 1.3; margin: 0 0 10px; }
     .paper .authors { color: var(--muted); font-size: 0.95rem; margin: 0 0 12px; }
@@ -229,8 +249,8 @@
     <div class="wrap">
       <a class="brand" href="#top">Nataraj Mocherla</a>
       <ul>
-        <li><a href="#research">Research</a></li>
         <li class="hide-sm"><a href="#patents">Patents</a></li>
+        <li><a href="#research">Research</a></li>
         <li><a href="#writing">Writing</a></li>
         <li><a href="https://www.dropbox.com/scl/fi/9wogisvkmovqbv6jnb6xp/Nataraj_Mocherla_Resume_Jan_2027.pdf?rlkey=rtc2o7vhhjz93n7q43c1em8bg&amp;st=qseyubej&amp;dl=0" target="_blank" rel="noopener">Résumé</a></li>
       </ul>
@@ -273,26 +293,6 @@
         <li>LLM agents</li>
       </ul>
     </section>
-    <section id="research" aria-labelledby="research-h">
-      <div class="section-head"><h2 id="research-h">Research</h2></div>
-      <!-- RESEARCH_PAPER -->
-      <article class="paper">
-        <p class="meta">EACL 2026 · Industry Track</p>
-        <h3>ShopperBench: A Benchmark for Personalized Shopping with Persona-Guided Simulation</h3>
-        <p class="authors">Yuan Ling, Chunqing Yuan, Shujing Dong, Yongjian Yang, <strong>Nataraj Mocherla</strong>, Ayush Goyal</p>
-        <p class="abstract">ShopperBench is a benchmark for evaluating how personalized shopping agents adapt to different user personas. It extends WebShop and τ²-Bench with persona-specific goals, reasoning traces, and preference signals, provides persona-guided baseline agents, and introduces three metrics: Persona Fidelity, Persona-Query Alignment, and Path Consistency.</p>
-        <p class="venue">Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 5: Industry Track), pp. 837–846. Rabat, Morocco, March 2026.</p>
-        <div class="actions">
-          <a class="btn primary" href="https://aclanthology.org/2026.eacl-industry.62.pdf" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
-            Read PDF
-          </a>
-          <a class="btn" href="https://aclanthology.org/2026.eacl-industry.62/" target="_blank" rel="noopener">ACL Anthology</a>
-          <a class="btn" href="https://doi.org/10.18653/v1/2026.eacl-industry.62" target="_blank" rel="noopener">DOI</a>
-        </div>
-      </article>
-      <!-- /RESEARCH_PAPER -->
-    </section>
     <section id="patents" aria-labelledby="patents-h">
       <div class="section-head"><h2 id="patents-h">Patents</h2></div>
       <article class="paper">
@@ -309,6 +309,40 @@
         </div>
       </article>
       <!-- Add additional patents here -->
+    </section>
+    <section id="research" aria-labelledby="research-h">
+      <div class="section-head"><h2 id="research-h">Research</h2></div>
+      <!-- RESEARCH_PAPER -->
+      <article class="paper">
+        <p class="meta">WACV 2027 · Workshop (UniMUG)</p>
+        <h3>Scaling Perception, Not Just Models: Semantic-then-Spatial Grounding for Dense GUIs</h3>
+        <p class="authors">Shreyash Kawalkar, Yuan Ling, Shujing Dong, Xuxiang Wu, <strong>Nataraj Mocherla</strong>, Ayush Goyal</p>
+        <p class="abstract">When a vision-language model misses a small target on a dense, high-resolution screen, the usual fix is a bigger model. This paper shows the bottleneck is largely how perception is allocated at test time. The training-free Semantic-then-Spatial Grounder (SSG) first reads the full screen to identify the target, then zooms in while carrying a short description of the target into each view. On ScreenSpot-Pro it raises a frozen Qwen3-VL 235B model from 62.6% to 78.7% accuracy, and lifts the frozen 8B model to 68.3%, above single-shot 32B and 235B.</p>
+        <p class="venue">Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops, UniMUG, pp. 711–719, 2027.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://openaccess.thecvf.com/content/WACV2027W/UniMUG/papers/Kawalkar_Scaling_Perception_Not_Just_Models_Semantic-then-Spatial_Grounding_for_Dense_GUIs_WACVW_2027_paper.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
+            Read PDF
+          </a>
+          <a class="btn" href="https://openaccess.thecvf.com/content/WACV2027W/UniMUG/html/Kawalkar_Scaling_Perception_Not_Just_Models_Semantic-then-Spatial_Grounding_for_Dense_GUIs_WACVW_2027_paper.html" target="_blank" rel="noopener">CVF Open Access</a>
+        </div>
+      </article>
+      <article class="paper">
+        <p class="meta">EACL 2026 · Industry Track</p>
+        <h3>ShopperBench: A Benchmark for Personalized Shopping with Persona-Guided Simulation</h3>
+        <p class="authors">Yuan Ling, Chunqing Yuan, Shujing Dong, Yongjian Yang, <strong>Nataraj Mocherla</strong>, Ayush Goyal</p>
+        <p class="abstract">ShopperBench is a benchmark for evaluating how personalized shopping agents adapt to different user personas. It extends WebShop and τ²-Bench with persona-specific goals, reasoning traces, and preference signals, provides persona-guided baseline agents, and introduces three metrics: Persona Fidelity, Persona-Query Alignment, and Path Consistency.</p>
+        <p class="venue">Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 5: Industry Track), pp. 837–846. Rabat, Morocco, March 2026.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://aclanthology.org/2026.eacl-industry.62.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
+            Read PDF
+          </a>
+          <a class="btn" href="https://aclanthology.org/2026.eacl-industry.62/" target="_blank" rel="noopener">ACL Anthology</a>
+          <a class="btn" href="https://doi.org/10.18653/v1/2026.eacl-industry.62" target="_blank" rel="noopener">DOI</a>
+        </div>
+      </article>
+      <!-- /RESEARCH_PAPER -->
     </section>
     <section id="writing" aria-labelledby="writing-h">
       <div class="section-head"><h2 id="writing-h">Writing</h2><span class="count">6 articles</span></div>
